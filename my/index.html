@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>&lt;model-viewer&gt; template</title>
+    <meta charset="utf-8">
+    <meta name="description" content="&lt;model-viewer&gt; template">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link type="text/css" href="./styles.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <!-- <model-viewer> HTML element -->
+    <model-viewer src="f var.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1" animation-name="mouse bowl">
+      <button class="Hotspot" slot="hotspot-1" data-surface="2 0 4410 4412 4457 0.029 0.771 0.200" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Slider
+          </div>
+      </button><button class="Hotspot" slot="hotspot-2" data-surface="5 0 185363 185361 185365 0.091 0.528 0.381" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">LED Screen
+          </div>
+      </button><button class="Hotspot" slot="hotspot-3" data-surface="4 0 4516 4518 4600 0.424 0.109 0.467" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Treat Container
+          </div>
+      </button><button class="Hotspot" slot="hotspot-4" data-surface="13 0 7872 7873 8048 0.067 0.166 0.767" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Moveable Moving Mouse Bowl</div>
+      </button><button class="Hotspot" slot="hotspot-5" data-surface="7 0 3206 3207 3341 0.021 0.899 0.081" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Water Tank</div>
+      </button><button class="Hotspot" slot="hotspot-6" data-surface="10 0 883 707 884 0.104 0.848 0.048" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Wheels
+          </div>
+      </button>
+      <div class="progress-bar hide" slot="progress-bar">
+          <div class="update-bar"></div>
+      </div>
+      <button slot="ar-button" id="ar-button">
+          View in your space
+      </button>
+      <div id="ar-prompt">
+          <img src="ar_hand_prompt.png">
+      </div>
+    </model-viewer>  
+    <script src="script.js"></script>
+    <!-- Loads <model-viewer> for browsers: -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/{{MODELVIEWER_VERSION}}/model-viewer.min.js"></script>
+  </body>
+</html>
